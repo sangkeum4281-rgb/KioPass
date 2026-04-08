@@ -21,15 +21,3 @@ feature/[기능]: 기능별 작업 브랜치 (ex: feature/login, feature/board-a
 
 [Chore]: 빌드 설정, 패키지 관리 수정
 
-예시: [Feat] Spring Security 로그인 필터 구현
-
-⚙️ 실행 방법 (Setup)
-Backend
-backend/src/main/resources/application.yml 설정 확인
-
-./gradlew bootRun
-
-Frontend
-flutter pub get
-
-flutter run
